@@ -1,0 +1,11 @@
+librosa>=0.10
+soundfile
+sounddevice
+numpy
+scipy
+scikit-learn
+umap-learn
+plotly
+dash>=2.14
+dash-bootstrap-components
+tqdm
